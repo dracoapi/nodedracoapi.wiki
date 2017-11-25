@@ -3,5 +3,11 @@ There is a conflict somewhere, this can be:
 * version mismatch, which mean you are using an outdated protocol version (please log an issue and I'll try to fix it)
 * data mismatch, like sending the wrong type of data of unexpected value
 
+## 412
+Precondition failed.  
+This can happend if some incorrect data is sent, like:
+* Trying to catch a creature when you don't have any of the given sphere
+* Trying to catch a creature when your bag is full
+
 ## 500
 * Check if you IP is banned
