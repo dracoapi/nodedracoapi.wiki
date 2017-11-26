@@ -1,3 +1,6 @@
+## 403
+* Check if you IP is banned
+
 ## 409
 There is a conflict somewhere, this can be:
 * version mismatch, which mean you are using an outdated protocol version (please log an issue and I'll try to fix it)
@@ -11,4 +14,7 @@ This can happend if some incorrect data is sent, like:
 * Trying to catch a creature when your bag is full
 
 ## 500
-* Check if you IP is banned
+The server crashed, and it's probably your fault :)
+I got it when:
+* Bad data sent (like sending an array when a string was expected)
+* IP is banned? (to be confirmed)
