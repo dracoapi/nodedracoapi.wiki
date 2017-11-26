@@ -16,5 +16,5 @@ This can happend if some incorrect data is sent, like:
 ## 500
 The server crashed, and it's probably your fault :)
 I got it when:
-* Bad data sent (like sending an array when a string was expected)
-* IP is banned? (to be confirmed)
+* Bad data sent (like sending an array when a string was expected) - you get an error as a response
+* IP is banned (no data returned)
