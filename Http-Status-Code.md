@@ -6,6 +6,7 @@ There is a conflict somewhere, this can be:
 ## 412
 Precondition failed.  
 This can happend if some incorrect data is sent, like:
+* Already logged elsewhere
 * Trying to catch a creature when you don't have any of the given sphere
 * Trying to catch a creature when your bag is full
 
